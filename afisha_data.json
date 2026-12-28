@@ -588,11 +588,11 @@
     "title": "02 января 2027 (сб) 18:00",
     "event_name": "Наливные яблочки",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1003",
-    "available": 38,
+    "available": 37,
     "zones": {
-      "Балкон": 38
+      "Балкон": 37
     },
-    "last_updated": "2026-12-28 01:30:16"
+    "last_updated": "2026-12-28 08:46:49"
   },
   "1006": {
     "title": "03 января 2027 (вс) 18:00",
@@ -600,64 +600,65 @@
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1006",
     "available": 54,
     "zones": {
-      "Балкон": 54
+      "Партер": 3,
+      "Балкон": 51
     },
-    "last_updated": "2026-12-28 01:30:52"
+    "last_updated": "2026-12-28 08:47:27"
   },
   "1004": {
     "title": "03 января 2027 (вс) 10:00",
     "event_name": "Маленькая ведьма",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1004",
-    "available": 323,
+    "available": 328,
     "zones": {
-      "Партер": 122,
+      "Партер": 127,
       "Балкон": 201
     },
-    "last_updated": "2026-12-28 01:30:28"
+    "last_updated": "2026-12-28 08:47:02"
   },
   "1005": {
     "title": "03 января 2027 (вс) 12:30",
     "event_name": "Маленькая ведьма",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1005",
-    "available": 208,
+    "available": 211,
     "zones": {
-      "Партер": 37,
+      "Партер": 40,
       "Балкон": 171
     },
-    "last_updated": "2026-12-28 01:30:40"
+    "last_updated": "2026-12-28 08:47:14"
   },
   "1007": {
     "title": "04 января 2027 (пн) 10:00",
     "event_name": "Аленький цветочек",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1007",
-    "available": 541,
+    "available": 521,
     "zones": {
-      "Партер": 338,
+      "Партер": 318,
       "Балкон": 203
     },
-    "last_updated": "2026-12-28 01:31:04"
+    "last_updated": "2026-12-28 08:47:39"
   },
   "1008": {
     "title": "04 января 2027 (пн) 12:30",
     "event_name": "Аленький цветочек",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1008",
-    "available": 460,
+    "available": 461,
     "zones": {
-      "Партер": 260,
+      "Партер": 261,
       "Балкон": 200
     },
-    "last_updated": "2026-12-28 01:31:17"
+    "last_updated": "2026-12-28 08:47:52"
   },
   "1009": {
     "title": "04 января 2027 (пн) 18:00",
     "event_name": "Пиковая дама",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1009",
-    "available": 77,
+    "available": 82,
     "zones": {
-      "Партер": 1,
+      "Партер": 6,
       "Балкон": 76
     },
-    "last_updated": "2026-12-28 01:31:29"
+    "last_updated": "2026-12-28 08:48:04"
   },
   "1011": {
     "title": "05 января 2027 (вт) 18:00",
@@ -667,18 +668,18 @@
     "zones": {
       "Балкон": 49
     },
-    "last_updated": "2026-12-28 01:31:53"
+    "last_updated": "2026-12-28 08:48:29"
   },
   "1010": {
     "title": "05 января 2027 (вт) 11:00",
     "event_name": "Клочки по закоулочкам",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1010",
-    "available": 336,
+    "available": 338,
     "zones": {
-      "Партер": 130,
+      "Партер": 132,
       "Балкон": 206
     },
-    "last_updated": "2026-12-28 01:31:41"
+    "last_updated": "2026-12-28 08:48:17"
   },
   "1015": {
     "title": "06 января 2027 (ср) 18:00",
@@ -686,39 +687,40 @@
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1015",
     "available": 0,
     "zones": {},
-    "last_updated": "2026-12-28 01:32:18"
+    "last_updated": "2026-12-28 08:48:54"
   },
   "1012": {
     "title": "06 января 2027 (ср) 11:00",
     "event_name": "Царевна Дуся",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1012",
-    "available": 550,
+    "available": 548,
     "zones": {
-      "Партер": 344,
+      "Партер": 342,
       "Балкон": 206
     },
-    "last_updated": "2026-12-28 01:32:06"
+    "last_updated": "2026-12-28 08:48:41"
   },
   "1013": {
     "title": "07 января 2027 (чт) 11:00",
     "event_name": "Маша и Витя против \"Диких гитар\"",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1013",
-    "available": 425,
+    "available": 427,
     "zones": {
-      "Партер": 219,
+      "Партер": 221,
       "Балкон": 206
     },
-    "last_updated": "2026-12-28 01:32:42"
+    "last_updated": "2026-12-28 08:49:18"
   },
   "1016": {
     "title": "07 января 2027 (чт) 18:00",
     "event_name": "Ночь перед Рождеством",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1016",
-    "available": 2,
+    "available": 4,
     "zones": {
+      "Партер": 2,
       "Балкон": 2
     },
-    "last_updated": "2026-12-28 01:32:30"
+    "last_updated": "2026-12-28 08:49:06"
   },
   "1017": {
     "title": "08 января 2027 (пт) 18:00",
@@ -728,26 +730,28 @@
     "zones": {
       "Балкон": 4
     },
-    "last_updated": "2026-12-28 01:32:54"
+    "last_updated": "2026-12-28 08:49:31"
   },
   "1014": {
     "title": "08 января 2027 (пт) 11:00",
     "event_name": "Царевна-лягушка",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1014",
-    "available": 480,
+    "available": 482,
     "zones": {
-      "Партер": 274,
+      "Партер": 276,
       "Балкон": 206
     },
-    "last_updated": "2026-12-28 01:33:06"
+    "last_updated": "2026-12-28 08:49:43"
   },
   "1026": {
     "title": "21 января 2027 (чт) 19:00",
     "event_name": "Страсти по Торчалову",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1026",
-    "available": 0,
-    "zones": {},
-    "last_updated": "2026-12-28 01:33:45"
+    "available": 1,
+    "zones": {
+      "Малый зал": 1
+    },
+    "last_updated": "2026-12-28 08:50:22"
   },
   "1018": {
     "title": "23 января 2027 (сб) 17:00",
@@ -758,7 +762,7 @@
       "Партер": 111,
       "Балкон": 193
     },
-    "last_updated": "2026-12-28 01:33:57"
+    "last_updated": "2026-12-28 08:50:34"
   },
   "1019": {
     "title": "24 января 2027 (вс) 11:00",
@@ -769,7 +773,7 @@
       "Партер": 301,
       "Балкон": 205
     },
-    "last_updated": "2026-12-28 01:34:09"
+    "last_updated": "2026-12-28 08:50:47"
   },
   "1020": {
     "title": "24 января 2027 (вс) 17:00",
@@ -780,7 +784,7 @@
       "Партер": 46,
       "Балкон": 173
     },
-    "last_updated": "2026-12-28 01:34:21"
+    "last_updated": "2026-12-28 08:50:59"
   },
   "1025": {
     "title": "28 января 2027 (чт) 19:00",
@@ -788,40 +792,40 @@
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1025",
     "available": 0,
     "zones": {},
-    "last_updated": "2026-12-28 01:34:32"
+    "last_updated": "2026-12-28 08:51:10"
   },
   "1021": {
     "title": "29 января 2027 (пт) 18:00",
     "event_name": "Капитанская дочка",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1021",
-    "available": 197,
+    "available": 196,
     "zones": {
-      "Партер": 26,
+      "Партер": 25,
       "Балкон": 171
     },
-    "last_updated": "2026-12-28 01:34:44"
+    "last_updated": "2026-12-28 08:51:22"
   },
   "1022": {
     "title": "30 января 2027 (сб) 17:00",
     "event_name": "У самого края",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1022",
-    "available": 213,
+    "available": 211,
     "zones": {
       "Партер": 34,
-      "Балкон": 179
+      "Балкон": 177
     },
-    "last_updated": "2026-12-28 01:34:56"
+    "last_updated": "2026-12-28 08:51:34"
   },
   "1024": {
     "title": "31 января 2027 (вс) 17:00",
     "event_name": "Наследники дядюшки Жоржа",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1024",
-    "available": 441,
+    "available": 438,
     "zones": {
-      "Партер": 237,
+      "Партер": 234,
       "Балкон": 204
     },
-    "last_updated": "2026-12-28 01:35:20"
+    "last_updated": "2026-12-28 08:51:59"
   },
   "1023": {
     "title": "31 января 2027 (вс) 11:00",
@@ -832,7 +836,7 @@
       "Партер": 161,
       "Балкон": 197
     },
-    "last_updated": "2026-12-28 01:35:08"
+    "last_updated": "2026-12-28 08:51:47"
   },
   "1002": {
     "title": "24 декабря (чт) 18:00",
@@ -857,23 +861,23 @@
     "title": "20 февраля 2027 (сб) 19:00",
     "event_name": "Идиот",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1035",
-    "available": 386,
+    "available": 384,
     "zones": {
       "Партер": 288,
-      "Балкон": 98
+      "Балкон": 96
     },
-    "last_updated": "2026-12-28 01:35:32"
+    "last_updated": "2026-12-28 08:52:11"
   },
   "1036": {
     "title": "21 февраля 2027 (вс) 19:00",
     "event_name": "Взрослые иры",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1036",
-    "available": 487,
+    "available": 481,
     "zones": {
-      "Партер": 356,
+      "Партер": 350,
       "Балкон": 131
     },
-    "last_updated": "2026-12-28 01:35:44"
+    "last_updated": "2026-12-28 08:52:24"
   },
   "1037": {
     "title": "22 февраля 2027 (пн) 18:00",
@@ -884,18 +888,18 @@
       "Партер": 394,
       "Балкон": 148
     },
-    "last_updated": "2026-12-28 01:35:56"
+    "last_updated": "2026-12-28 08:52:36"
   },
   "1038": {
     "title": "23 февраля 2027 (вт) 18:00",
     "event_name": "Записки сумасшедшего",
     "url": "https://quicktickets.ru/dzerjinsk-dramteatr/s1038",
-    "available": 591,
+    "available": 590,
     "zones": {
-      "Партер": 402,
+      "Партер": 401,
       "Балкон": 189
     },
-    "last_updated": "2026-12-28 01:36:08"
+    "last_updated": "2026-12-28 08:52:48"
   },
   "1039": {
     "title": "24 февраля 2027 (ср) 19:00",
@@ -906,6 +910,6 @@
       "Партер": 448,
       "Балкон": 204
     },
-    "last_updated": "2026-12-28 01:36:20"
+    "last_updated": "2026-12-28 08:53:01"
   }
 }
